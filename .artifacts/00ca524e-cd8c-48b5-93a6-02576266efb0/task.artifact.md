@@ -1,0 +1,3 @@
+- [x] Update `MainActivity` name in `AndroidManifest.xml`
+- [x] Deploy and verify on device
+- [x] Create walkthrough

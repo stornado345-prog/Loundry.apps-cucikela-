@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Washing machine body with rounded corners -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,26 C30.686,26 28,28.686 28,32 L28,76 C28,79.314 30.686,82 34,82 L74,82 C77.314,82 80,79.314 80,76 L80,32 C80,28.686 77.314,26 74,26 Z M34,30 L74,30 C75.105,30 76,30.895 76,32 L76,38 L32,38 L32,32 C32,30.895 32.895,30 34,30 Z M32,42 L76,42 L76,76 C76,77.105 75.105,78 74,78 L34,78 C32.895,78 32,77.105 32,76 Z" />
+    <!-- Control buttons on top panel -->
+    <path
+        android:fillColor="#632CE5"
+        android:pathData="M37,34m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#632CE5"
+        android:pathData="M43,34m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#632CE5"
+        android:pathData="M67,32h6v4h-6z" />
+    <!-- Outer drum ring -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,46 C45.163,46 38,53.163 38,62 C38,70.837 45.163,78 54,78 C62.837,78 70,70.837 70,62 C70,53.163 62.837,46 54,46 Z M54,50 C60.627,50 66,55.373 66,62 C66,68.627 60.627,74 54,74 C47.373,74 42,68.627 42,62 C42,55.373 47.373,50 54,50 Z" />
+    <!-- Inner water ripple / swirl -->
+    <path
+        android:fillColor="#E8DEFF"
+        android:pathData="M54,53 C49.03,53 45,57.03 45,62 C45,64.2 45.8,66.2 47.1,67.7 C48.5,65.5 50.8,64 53.5,64 C57,64 59.5,66.5 61.2,65.2 C62.4,64.3 63,63.2 63,62 C63,57.03 58.97,53 54,53 Z" />
+</vector>
+

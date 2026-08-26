@@ -1,0 +1,7 @@
+{
+  "name": "LaundryPro",
+  "description": "Modern laundry & garment care on-demand service with pickup scheduling, active order tracking, comprehensive catalog, and clean Material 3 design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
